@@ -22,6 +22,7 @@ It combines the keyboard maker's config ([a741725193/zmk-new_corne](https://gith
 | Joystick | Arrows + Enter on the base layer. Holding any layer key turns it into a mouse pointer, centre press = left click. |
 | Encoder | Volume. Can be remapped in DYA Studio without reflashing. |
 | Backlight | 40% at start, off after 30 s idle. Hold NUMBER (left thumb) + C to toggle, + V to cycle brightness. |
+| Screen (nice!view) | Always powered. If it ever goes blank, hold SYMBOL (right thumb) + C once to switch its power back on. Turning RGB off no longer cuts it. |
 | Soft off | Hold Fn (Space) + hold Tab for 2 s. Both halves switch fully off for carrying. Press each half's reset button once to wake. |
 | Sleep | Deep sleep after 1 hour without typing. The first keypress after that wakes it and is not typed. |
 | Bluetooth | 1M radio mode for a more stable link (`CONFIG_ZMK_BLE_EXPERIMENTAL_CONN`). Connection interval stays at ZMK defaults; forcing it caused the freeze + key-repeat spam in Sept 2026. |
